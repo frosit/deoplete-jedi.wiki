@@ -79,7 +79,7 @@ that you use separate virtual environments for Neovim, and only Neovim.  This
 will remove the need to install the `neovim` package in each virtual
 environment.  The following examples uses [pyenv][].  There are
 [tips](#tips-for-using-pyenv) below for installing and using `pyenv` without
-much effort.  `TODO: add instructions for pyvenv and virtualenv`
+much effort. You can add the commands to manage virtualenvs in `pyenv` by [installing the pyenv-virtualenv plugin](https://github.com/pyenv/pyenv-virtualenv#installation).
 
 ```shell
 pyenv install {Specify the latest Python3 version}
